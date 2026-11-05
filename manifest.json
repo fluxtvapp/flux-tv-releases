@@ -1,8 +1,8 @@
 {
-  "versionCode": 168,
-  "versionName": "1.68",
-  "apkUrl": "https://github.com/fluxtvapp/flux-tv-releases/releases/download/1.68/flux-1.68.apk",
-  "sha256": "e745761a7735ee7295aaa5709e689d88d2f5810fcc5618869f4b63318fdf6e3e",
-  "changelog": "Fixes a crash on Android 9 and older when searching for releases (for example, when resuming a series). Includes everything from 1.67: recommended community parser servers in one tap, Trakt “Remove from row” drops a show on all your devices, posters load again.",
+  "versionCode": 169,
+  "versionName": "1.69",
+  "apkUrl": "https://github.com/fluxtvapp/flux-tv-releases/releases/download/1.69/flux-1.69.apk",
+  "sha256": "c2a2adc6a8ae0b13efbaa5810f1f020e70c95dea60a68ff20d652c622b06e7e6",
+  "changelog": "Live TV now lives in the Pult app: the menu item opens it or installs it in one tap, and Pult offers to move your playlists. Posters load again where TMDB is blocked, and the app no longer crashes there. New in Settings: Our apps (Pult and Viy). Plus fixes for Home rows and the Top 10.",
   "minSupported": 1
 }
