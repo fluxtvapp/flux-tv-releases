@@ -1,8 +1,8 @@
 {
-  "versionCode": 169,
-  "versionName": "1.69",
-  "apkUrl": "https://github.com/fluxtvapp/flux-tv-releases/releases/download/1.69/flux-1.69.apk",
-  "sha256": "c2a2adc6a8ae0b13efbaa5810f1f020e70c95dea60a68ff20d652c622b06e7e6",
-  "changelog": "Live TV now lives in the Pult app: the menu item opens it or installs it in one tap, and Pult offers to move your playlists. Posters load again where TMDB is blocked, and the app no longer crashes there. New in Settings: Our apps (Pult and Viy). Plus fixes for Home rows and the Top 10.",
+  "versionCode": 170,
+  "versionName": "1.70",
+  "apkUrl": "https://github.com/fluxtvapp/flux-tv-releases/releases/download/1.70/flux-1.70.apk",
+  "sha256": "1b64493fef17687a98a0bff371f26503a474dc55b24800909faadf8bd520aca4",
+  "changelog": "My List is now three menu items: Favorites, Watching and History. A clock on the control panel, a Fill screen button, and forced subtitles that turn on by themselves for the audio language.",
   "minSupported": 1
 }
