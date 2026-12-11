@@ -1,8 +1,8 @@
 {
-  "versionCode": 170,
-  "versionName": "1.70",
-  "apkUrl": "https://github.com/fluxtvapp/flux-tv-releases/releases/download/1.70/flux-1.70.apk",
-  "sha256": "1b64493fef17687a98a0bff371f26503a474dc55b24800909faadf8bd520aca4",
-  "changelog": "My List is now three menu items: Favorites, Watching and History. A clock on the control panel, a Fill screen button, and forced subtitles that turn on by themselves for the audio language.",
+  "versionCode": 171,
+  "versionName": "1.71",
+  "apkUrl": "https://github.com/fluxtvapp/flux-tv-releases/releases/download/1.71/flux-1.71.apk",
+  "sha256": "5a9d4f9c7933ee51b7204bc26107ad672def9b2fdde48456485753940b574166",
+  "changelog": "Release search is reliable again: a server that closed its usual search path is now searched another way, a silent server no longer holds up results, and the recommended server list is refreshed. Auto-pick skips camrips, and season packs of series are found better.",
   "minSupported": 1
 }
