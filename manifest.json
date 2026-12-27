@@ -1,8 +1,8 @@
 {
-  "versionCode": 171,
-  "versionName": "1.71",
-  "apkUrl": "https://github.com/fluxtvapp/flux-tv-releases/releases/download/1.71/flux-1.71.apk",
-  "sha256": "5a9d4f9c7933ee51b7204bc26107ad672def9b2fdde48456485753940b574166",
-  "changelog": "Release search is reliable again: a server that closed its usual search path is now searched another way, a silent server no longer holds up results, and the recommended server list is refreshed. Auto-pick skips camrips, and season packs of series are found better.",
+  "versionCode": 172,
+  "versionName": "1.72",
+  "apkUrl": "https://github.com/fluxtvapp/flux-tv-releases/releases/download/1.72/flux-1.72.apk",
+  "sha256": "7b8dcc08ca0771fa754c6ddb2a33d86c1becfc88f11908713e52f5f78db1fa24",
+  "changelog": "A new look and smoother scrolling across the app. Title pages show the rest of the franchise, trailers play in HD, and the player gets a sleep timer and night sound. New logo and splash screen.",
   "minSupported": 1
 }
