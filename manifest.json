@@ -1,8 +1,8 @@
 {
-  "versionCode": 172,
-  "versionName": "1.72",
-  "apkUrl": "https://github.com/fluxtvapp/flux-tv-releases/releases/download/1.72/flux-1.72.apk",
-  "sha256": "7b8dcc08ca0771fa754c6ddb2a33d86c1becfc88f11908713e52f5f78db1fa24",
-  "changelog": "A new look and smoother scrolling across the app. Title pages show the rest of the franchise, trailers play in HD, and the player gets a sleep timer and night sound. New logo and splash screen.",
+  "versionCode": 173,
+  "versionName": "1.73",
+  "apkUrl": "https://github.com/fluxtvapp/flux-tv-releases/releases/download/1.73/flux-1.73.apk",
+  "sha256": "a0532de406f15c748f37cc052916df6a131d7f9e94dd9c45be967901e5c4d49c",
+  "changelog": "This update fixes the problem with parser servers that have started shutting down. Working servers were added to the recommended list, along with support for Torrentio and Meteor. To add them, open Settings → Parser servers → Recommended servers.",
   "minSupported": 1
 }
